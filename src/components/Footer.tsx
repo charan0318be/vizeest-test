@@ -1,4 +1,4 @@
-import logoImg from "@/assets/logo.png";
+import logoImg from "@/assets/Header-logo.png";
 import { Mail, Linkedin, Twitter } from "lucide-react";
 
 export function Footer() {

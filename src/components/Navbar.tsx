@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import logoImg from "@/assets/logo.png";
+import logoImg from "@/assets/Header-logo.png";
 import { Menu, X, ArrowRight } from "lucide-react";
 
 const sections = [
